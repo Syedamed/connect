@@ -229,4 +229,658 @@
       color: #0B2A20;
     }
 
-    .btn-
+    .btn-gold:hover {
+      opacity: 0.94;
+    }
+
+    .btn-outline {
+      background: var(--emerald-soft);
+      color: var(--ivory);
+      border-color: var(--border-gold);
+    }
+
+    .btn-outline:hover {
+      background: #196049;
+    }
+
+    .saved-toast {
+      display: none;
+      font-size: 12.5px;
+      color: var(--gold-light);
+      margin-top: 8px;
+    }
+
+    .icon {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    /* RIGHT HERO SNAPSHOT CARD */
+    .snapshot-card {
+      background: rgba(14, 59, 44, 0.72);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.35);
+    }
+
+    .snapshot-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(200, 162, 74, 0.25);
+    }
+
+    .snapshot-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .snapshot-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .snapshot-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .snapshot-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.11em;
+      color: rgba(247, 243, 233, 0.62);
+    }
+
+    .snapshot-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ivory);
+    }
+
+    /* LIGHT IVORY SECTIONS */
+    .section-ivory {
+      background: var(--ivory);
+      color: var(--ink);
+      padding: 60px 0;
+    }
+
+    .section-emerald {
+      background: linear-gradient(180deg, var(--emerald) 0%, var(--emerald-deep) 100%);
+      color: var(--ivory);
+      padding: 60px 0;
+      border-top: 1px solid rgba(200, 162, 74, 0.25);
+      border-bottom: 1px solid rgba(200, 162, 74, 0.25);
+    }
+
+    .section-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #8E6E24;
+      margin-bottom: 8px;
+    }
+
+    .section-emerald .section-kicker {
+      color: var(--gold-light);
+    }
+
+    .section-title {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 600;
+      color: var(--emerald);
+      margin-bottom: 10px;
+    }
+
+    .section-emerald .section-title {
+      color: var(--ivory);
+    }
+
+    .section-lead {
+      font-size: 14.5px;
+      color: var(--muted);
+      max-width: 650px;
+      margin-bottom: 30px;
+    }
+
+    .section-emerald .section-lead {
+      color: rgba(247, 243, 233, 0.78);
+    }
+
+    /* PORTFOLIO GRID */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      background: var(--ivory-card);
+      border: 1px solid var(--border-ink);
+      border-left: 3.5px solid var(--gold);
+      border-radius: 12px;
+      padding: 20px 20px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .product-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+
+    .product-num {
+      font-family: Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--emerald);
+    }
+
+    .product-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: var(--emerald);
+      background: rgba(14, 59, 44, 0.08);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .product-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--emerald);
+      margin-bottom: 6px;
+    }
+
+    .product-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .spec-line {
+      padding-top: 10px;
+      border-top: 1px solid rgba(14, 59, 44, 0.1);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* WORKFLOW / STANDARDS GRID */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .process-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(200, 162, 74, 0.3);
+      border-radius: 12px;
+      padding: 22px 20px;
+    }
+
+    .process-step {
+      font-family: Georgia, serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold-light);
+      margin-bottom: 8px;
+    }
+
+    .process-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ivory);
+      margin-bottom: 8px;
+    }
+
+    .process-card p {
+      font-size: 13.5px;
+      color: rgba(247, 243, 233, 0.8);
+      line-height: 1.5;
+    }
+
+    /* CONTACT BAND */
+    .contact-box {
+      background: var(--ivory-card);
+      border: 1px solid var(--border-ink);
+      border-top: 3px solid var(--gold);
+      border-radius: 14px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .contact-box h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 26px;
+      color: var(--emerald);
+      margin-bottom: 8px;
+    }
+
+    .contact-box p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .direct-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .direct-meta a {
+      color: var(--emerald);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .btn-dark {
+      background: var(--emerald);
+      color: var(--ivory);
+      border-color: var(--emerald);
+    }
+
+    .btn-dark:hover {
+      background: var(--emerald-soft);
+    }
+
+    .btn-light {
+      background: var(--ivory);
+      color: var(--emerald);
+      border-color: rgba(14, 59, 44, 0.28);
+    }
+
+    .btn-light:hover {
+      background: #EFE9DA;
+    }
+
+    .span-2 {
+      grid-column: span 2;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--emerald-deep);
+      color: rgba(247, 243, 233, 0.72);
+      padding: 26px 0 34px;
+      font-size: 12.5px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-tag {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-light);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 820px) {
+      .hero-grid,
+      .product-grid,
+      .process-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links a:not(.nav-qr) {
+        display: none;
+      }
+
+      .hero {
+        padding: 38px 0 40px;
+      }
+
+      .section-ivory,
+      .section-emerald {
+        padding: 44px 0;
+      }
+
+      .contact-box {
+        padding: 22px 18px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .contact-btns {
+        grid-template-columns: 1fr;
+      }
+
+      .span-2 {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <img src="./logo.png" alt="Syed Trade Emblem" />
+        <div class="brand-text">
+          <span class="brand-name">SYED TRADE</span>
+          <span class="brand-sub">Purba Bardhaman · India</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#portfolio">Products</a>
+        <a href="#standards">Sourcing</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-qr" href="./qr/">Digital Card</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">Direct · Traceable · Export-Ready</span>
+        <h1>SYED SARFARAJ AMED</h1>
+        <div class="hero-role">Agri-Export Desk &amp; Integrated Farm Founder</div>
+        <p class="hero-desc">
+          Direct farm-gate sourcing, grading coordination, and export supply from Purba Bardhaman, West Bengal — connecting verified local farmer clusters with domestic B2B and international buyers.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="https://wa.me/918768618010?text=Hello%20Syed%2C%20I%20visited%20syedtrade.in%20and%20would%20like%20to%20request%20an%20agri-export%20quote." target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+            </svg>
+            Request Quote on WhatsApp
+          </a>
+
+          <button class="btn btn-outline" type="button" onclick="saveContact()">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="8.5" cy="7" r="4"/>
+              <line x1="20" y1="8" x2="20" y2="14"/>
+              <line x1="23" y1="11" x2="17" y2="11"/>
+            </svg>
+            Save Contact
+          </button>
+
+          <a class="btn btn-outline" href="mailto:syed@syedtrade.in?subject=Export%20Inquiry%20%E2%80%94%20syedtrade.in">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            Email Desk
+          </a>
+        </div>
+        <div id="savedToast" class="saved-toast">Contact card downloaded — tap to save to your phonebook.</div>
+      </div>
+
+      <aside class="snapshot-card" aria-label="Operational Overview">
+        <div class="snapshot-head">
+          <span class="snapshot-title">Export Desk Snapshot</span>
+          <img src="./logo.png" alt="" width="24" height="32" style="object-fit: contain;" />
+        </div>
+        <ul class="snapshot-list">
+          <li class="snapshot-item">
+            <span class="snapshot-label">Sourcing Origin</span>
+            <span class="snapshot-val">Memari, Purba Bardhaman, West Bengal</span>
+          </li>
+          <li class="snapshot-item">
+            <span class="snapshot-label">Dispatch Gateways</span>
+            <span class="snapshot-val">Kolkata Air Cargo (CCU) &amp; Kolkata / Haldia Sea Port</span>
+          </li>
+          <li class="snapshot-item">
+            <span class="snapshot-label">Core Categories</span>
+            <span class="snapshot-val">GI Rice · Traceable Perishables · Spices &amp; Khejur Gur</span>
+          </li>
+          <li class="snapshot-item">
+            <span class="snapshot-label">Trade Terms</span>
+            <span class="snapshot-val">FOB / FCA Kolkata · CIF Destination · Trial Air Lots</span>
+          </li>
+          <li class="snapshot-item">
+            <span class="snapshot-label">Direct Desk</span>
+            <span class="snapshot-val">syed@syedtrade.in · +91 87686 18010</span>
+          </li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="portfolio" class="section-ivory">
+    <div class="container">
+      <div class="section-kicker">Purba Bardhaman Agri-Export Cluster</div>
+      <h2 class="section-title">Core Supply Portfolio</h2>
+      <p class="section-lead">
+        Sourced directly from Bengal's primary rice bowl and smallholder horticulture clusters with spec-matched grading, clean packing, and full export documentation coordination.
+      </p>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div>
+            <div class="product-top">
+              <span class="product-num">01</span>
+              <span class="product-tag">HS 1006 · Air / Sea</span>
+            </div>
+            <h3>GI Gobindobhog &amp; Non-Basmati Rice</h3>
+            <p>
+              Aromatic short-grain GI Gobindobhog and parboiled non-Basmati varieties (Miniket, Banskathi, Swarna) aggregated directly from Purba Bardhaman mills and farmer clusters.
+            </p>
+          </div>
+          <div class="spec-line">Sortex-cleaned · Controlled moisture · 5 kg / 25 kg / 50 kg PP &amp; BOPP packs</div>
+        </article>
+
+        <article class="product-card">
+          <div>
+            <div class="product-top">
+              <span class="product-num">02</span>
+              <span class="product-tag">HortiNet · Air Cargo</span>
+            </div>
+            <h3>Traceable Fresh Fruits &amp; Vegetables</h3>
+            <p>
+              Export-grade okra, green chilli, bitter gourd, drumstick, and seasonal Bengal fruits harvested to uniform calibre with GAP/MRL focus and pre-cooled packing.
+            </p>
+          </div>
+          <div class="spec-line">5-ply ventilated cartons · Cold-chain dispatch via Kolkata (CCU)</div>
+        </article>
+
+        <article class="product-card">
+          <div>
+            <div class="product-top">
+              <span class="product-num">03</span>
+              <span class="product-tag">Seasonal &amp; Dry Lines</span>
+            </div>
+            <h3>Indian Spices &amp; Winter Khejur Gur</h3>
+            <p>
+              Selected whole and ground spices alongside pure winter West Bengal Date Palm Jaggery (<em>Nolen Gur</em> &amp; <em>Patali</em> blocks/powder) prepared without cane-sugar adulteration.
+            </p>
+          </div>
+          <div class="spec-line">Food-grade bulk &amp; retail packs · Ideal for GCC, UK, US &amp; ASEAN diaspora</div>
+        </article>
+
+        <article class="product-card">
+          <div>
+            <div class="product-top">
+              <span class="product-num">04</span>
+              <span class="product-tag">Memari Hub</span>
+            </div>
+            <h3>Integrated Farm &amp; Grading Cluster</h3>
+            <p>
+              Multi-crop model farm and perennial pond ecosystem in Memari supporting farm-gate primary sorting, crate grading, and smallholder aggregation for reliable lot quality.
+            </p>
+          </div>
+          <div class="spec-line">Direct cluster linkage · Transparent farm-to-port batch logs</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="standards" class="section-emerald">
+    <div class="container">
+      <div class="section-kicker">Execution Standards</div>
+      <h2 class="section-title">How Every Shipment Is Handled</h2>
+      <p class="section-lead">
+        Built around buyer specs first—minimizing transit loss, paperwork friction, and lot-to-lot variation from harvest to handover.
+      </p>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <div class="process-step">STEP 01</div>
+          <h3>Origin Verification &amp; Grading</h3>
+          <p>
+            Direct procurement in Purba Bardhaman with strict visual sorting, broken-percentage/moisture verification for rice, and uniform calibre selection for fresh produce.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step">STEP 02</div>
+          <h3>Export Packing &amp; Cold Chain</h3>
+          <p>
+            Destination-compliant corrugated cartons, individual fruit protection where required, pre-shipment photo/temperature logs, and coordinated reefer or FCL movement.
+          </p>
+        </div>
+
+        <div class="process-card">
+          <div class="process-step">STEP 03</div>
+          <h3>Compliance &amp; Clear Terms</h3>
+          <p>
+            End-to-end coordination with APEDA-registered entities, CHAs, and forwarders for Phytosanitary Certificates, CEPA/FTA Certificates of Origin, and transparent FOB/CIF quotes.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section-ivory">
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <div class="section-kicker">Direct Export Inquiries</div>
+          <h2>Let’s Discuss Your Requirement</h2>
+          <p>
+            Share your target product, destination port/airport, packaging preference, and trial volume. Product specification sheets and current FOB/CIF indications are shared within 24 hours.
+          </p>
+          <div class="direct-meta">
+            <div>Email: <a href="mailto:syed@syedtrade.in">syed@syedtrade.in</a></div>
+            <div>Phone / WhatsApp: <a href="tel:+918768618010">+91 87686 18010</a></div>
+            <div>Base: Memari, Purba Bardhaman · West Bengal, India</div>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a class="btn btn-gold span-2" href="https://wa.me/918768618010?text=Hello%20Syed%2C%20I%20would%20like%20to%20inquire%20about%20sourcing%20from%20West%20Bengal." target="_blank" rel="noopener">
+            Chat on WhatsApp
+          </a>
+          <a class="btn btn-dark" href="mailto:syed@syedtrade.in?subject=Export%20Inquiry%20%E2%80%94%20syedtrade.in">
+            Send Email
+          </a>
+          <a class="btn btn-dark" href="tel:+918768618010">
+            Call Direct
+          </a>
+          <a class="btn btn-light" href="https://www.linkedin.com/in/akashsyed/" target="_blank" rel="noopener">
+            LinkedIn
+          </a>
+          <a class="btn btn-light" href="./qr/">
+            Mobile QR Card
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Syed Sarfaraj Amed · <span style="color: var(--ivory);">syedtrade.in</span></div>
+      <div class="footer-tag">Farm-to-Port · Purba Bardhaman · West Bengal</div>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/akashsyed/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/AkashSYED" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="./qr/">QR Card</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function saveContact() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Amed;Syed Sarfaraj;;;",
+        "FN:Syed Sarfaraj Amed",
+        "TITLE:Agri-Export & Integrated Farm Founder",
+        "ORG:Syed Trade | Purba Bardhaman Agri-Export Cluster",
+        "TEL;TYPE=CELL,VOICE:+918768618010",
+        "EMAIL;TYPE=WORK,INTERNET:syed@syedtrade.in",
+        "URL:https://syedtrade.in",
+        "ADR;TYPE=WORK:;;Memari;Purba Bardhaman;West Bengal;;India",
+        "NOTE:GI Gobindobhog Rice | HortiNet Traceable Produce | Spices & Khejur Gur",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Syed_Sarfaraj_Amed.vcf";
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+      const toast = document.getElementById("savedToast");
+      toast.style.display = "block";
+    }
+  </script>
+</body>
+</html>
