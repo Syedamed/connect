@@ -9,6 +9,7 @@
   <meta property="og:description" content="GI Gobindobhog Rice, Traceable Fresh Produce, Spices &amp; Integrated Farm Cluster sourcing via Kolkata Air (CCU) &amp; Sea Ports." />
   <meta property="og:url" content="https://syedtrade.in" />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://syedtrade.in/og-banner.jpg" />
   <link rel="canonical" href="https://syedtrade.in" />
   <link rel="icon" type="image/png" href="./logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -625,6 +626,13 @@
       background: #FFFFFF;
     }
 
+    .quote-feedback {
+      font-size: 12.5px;
+      color: var(--emerald);
+      font-weight: 600;
+      min-height: 18px;
+    }
+
     .btn-dark {
       background: var(--emerald);
       color: var(--ivory);
@@ -640,6 +648,56 @@
     }
 
     .btn-light:hover { background: #EDE6D6; }
+
+    /* COMPLIANCE & EXPORT READINESS STRIP */
+    .compliance-strip {
+      background: #0A281E;
+      border-top: 1px solid rgba(200, 162, 74, 0.26);
+      border-bottom: 1px solid rgba(200, 162, 74, 0.26);
+      padding: 34px 0;
+    }
+
+    .compliance-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .compliance-note {
+      font-size: 12.5px;
+      color: rgba(247, 243, 233, 0.68);
+    }
+
+    .compliance-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .compliance-card {
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(200, 162, 74, 0.3);
+      border-radius: 11px;
+      padding: 15px 16px;
+    }
+
+    .compliance-code {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 4px;
+    }
+
+    .compliance-desc {
+      font-size: 12.5px;
+      color: rgba(247, 243, 233, 0.78);
+      line-height: 1.45;
+    }
 
     /* FOOTER */
     footer {
@@ -678,7 +736,8 @@
       .hero-grid,
       .product-grid,
       .process-grid,
-      .quote-box {
+      .quote-box,
+      .compliance-grid {
         grid-template-columns: 1fr;
       }
 
@@ -694,7 +753,8 @@
 
     @media (max-width: 500px) {
       .avatar { width: 64px; height: 64px; }
-      .hero-actions .btn { width: 100%; }
+      .hero-actions .btn,
+      .quote-form .btn { width: 100%; }
       .quote-form { grid-template-columns: 1fr; }
       .full { grid-column: span 1; }
     }
@@ -942,7 +1002,7 @@
           <div class="section-kicker">Direct Export Inquiries</div>
           <h2>Build a Quick Quote Request</h2>
           <p>
-            Select your product and destination to send a structured inquiry straight to our WhatsApp or Email desk. Current Ex-Mill, FOB, or CIF indications are shared within 24 hours.
+            Select your product and destination to send a structured inquiry via WhatsApp or Email—or copy the formatted RFQ text to paste directly into a corporate web portal.
           </p>
           <div class="direct-meta">
             <div>Email: <a href="mailto:syed@syedtrade.in">syed@syedtrade.in</a></div>
@@ -987,17 +1047,47 @@
             Send via Email
           </button>
 
-          <a class="btn btn-light" href="./qr/">
-            Open Mobile QR Card
-          </a>
+          <button type="button" class="btn btn-light" id="copyQuoteBtn" onclick="copyQuoteText()">
+            Copy Inquiry Text
+          </button>
+
+          <div id="quoteFeedback" class="quote-feedback full" aria-live="polite"></div>
         </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="compliance-strip" aria-label="Compliance and Export Readiness">
+    <div class="container">
+      <div class="compliance-head">
+        <div class="section-kicker" style="margin-bottom: 0;">Compliance &amp; Export Readiness</div>
+        <div class="compliance-note">Documentation &amp; inspection coordination via APEDA-registered FPC partners</div>
+      </div>
+
+      <div class="compliance-grid">
+        <div class="compliance-card">
+          <div class="compliance-code">APEDA RCMC</div>
+          <div class="compliance-desc">Scheduled agri-food &amp; FPC export linkage for rice, produce, and specialty lines.</div>
+        </div>
+        <div class="compliance-card">
+          <div class="compliance-code">DGFT IEC &amp; CoO</div>
+          <div class="compliance-desc">Customs-ready EDI filing, CEPA / FTA Certificates of Origin, and RCAC/PQMS support.</div>
+        </div>
+        <div class="compliance-card">
+          <div class="compliance-code">FSSAI &amp; Hygiene</div>
+          <div class="compliance-desc">Sortex-cleaned milling and food-grade packing aligned to buyer import standards.</div>
+        </div>
+        <div class="compliance-card">
+          <div class="compliance-code">Lab &amp; SGS Ready</div>
+          <div class="compliance-desc">Batch-wise NABL COA, phytosanitary checks, and optional third-party inspection.</div>
+        </div>
       </div>
     </div>
   </section>
 
   <footer>
     <div class="container footer-inner">
-      <div>© 2026 Syed Sarfaraj Amed · <span style="color: var(--ivory);">syedtrade.in</span></div>
+      <div>© <span id="yr">2026</span> Syed Sarfaraj Amed · <span style="color: var(--ivory);">syedtrade.in</span></div>
       <div class="footer-tag">Farm-to-Port · Purba Bardhaman · West Bengal</div>
       <div class="footer-links">
         <a href="./spec-sheet.pdf" target="_blank" rel="noopener">Spec Sheet</a>
@@ -1009,6 +1099,12 @@
   </footer>
 
   <script>
+    (function setCopyrightYear() {
+      const y = new Date().getFullYear();
+      const el = document.getElementById("yr");
+      if (el && y > 2026) el.textContent = "2026–" + y;
+    })();
+
     function showToast(msg) {
       const toast = document.getElementById("toastMsg");
       toast.textContent = msg;
@@ -1017,14 +1113,40 @@
       window._toastTimer = setTimeout(() => { toast.style.display = "none"; }, 3500);
     }
 
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        return true;
+      } catch (e) {
+        return false;
+      } finally {
+        document.body.removeChild(ta);
+      }
+    }
+
     function copyEmail() {
       const email = "syed@syedtrade.in";
+      const btnText = document.getElementById("copyEmailText");
+      const done = () => {
+        btnText.textContent = "Copied!";
+        showToast("Copied syed@syedtrade.in to clipboard.");
+        setTimeout(() => { btnText.textContent = "Copy Email"; }, 2200);
+      };
+
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(email).then(() => {
-          document.getElementById("copyEmailText").textContent = "Copied!";
-          showToast("Copied syed@syedtrade.in to clipboard.");
-          setTimeout(() => { document.getElementById("copyEmailText").textContent = "Copy Email"; }, 2200);
+        navigator.clipboard.writeText(email).then(done).catch(() => {
+          if (fallbackCopy(email)) done();
+          else window.location.href = "mailto:" + email;
         });
+      } else if (fallbackCopy(email)) {
+        done();
       } else {
         window.location.href = "mailto:" + email;
       }
@@ -1047,6 +1169,31 @@
       const subject = encodeURIComponent(`Export Quote Request: ${product} — syedtrade.in`);
       const body = encodeURIComponent(buildQuoteText());
       window.location.href = `mailto:syed@syedtrade.in?subject=${subject}&body=${body}`;
+    }
+
+    function copyQuoteText() {
+      const text = buildQuoteText();
+      const btn = document.getElementById("copyQuoteBtn");
+      const fb = document.getElementById("quoteFeedback");
+      const done = () => {
+        btn.textContent = "Copied Inquiry!";
+        fb.textContent = "Inquiry copied — paste into Gmail, LinkedIn, or an RFQ portal.";
+        setTimeout(() => {
+          btn.textContent = "Copy Inquiry Text";
+          fb.textContent = "";
+        }, 3500);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => {
+          if (fallbackCopy(text)) done();
+          else fb.textContent = "Select and copy from your mail draft.";
+        });
+      } else if (fallbackCopy(text)) {
+        done();
+      } else {
+        fb.textContent = "Select and copy from your mail draft.";
+      }
     }
 
     function saveContact() {
