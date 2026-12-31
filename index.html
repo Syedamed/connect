@@ -119,7 +119,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 20px;
       font-size: 13.5px;
       font-weight: 500;
       color: rgba(247, 243, 233, 0.84);
@@ -497,6 +497,12 @@
       gap: 8px;
     }
 
+    .spec-links {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+
     .pdf-inline {
       color: var(--emerald);
       text-decoration: underline;
@@ -751,7 +757,7 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      .nav-links a:not(.nav-qr) { display: none; }
+      .nav-links a:not(.nav-qr):not(.nav-keep) { display: none; }
       .hero { padding: 40px 0 42px; }
       .section-ivory, .section-emerald { padding: 46px 0; }
       .quote-box { padding: 22px 18px; }
@@ -778,6 +784,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#portfolio">Products</a>
+        <a class="nav-keep" href="./gallery/">Gallery</a>
         <a href="#standards">Sourcing</a>
         <a href="#quote">Quick Quote</a>
         <a href="./spec-sheet.pdf" target="_blank" rel="noopener">Spec Sheet</a>
@@ -810,6 +817,15 @@
               <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
             </svg>
             Request Quote
+          </a>
+
+          <a class="btn btn-outline" href="./gallery/">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <circle cx="8.5" cy="8.5" r="1.5"/>
+              <polyline points="21 15 16 10 5 21"/>
+            </svg>
+            Grain Gallery
           </a>
 
           <a class="btn btn-outline" href="./spec-sheet.pdf" target="_blank" rel="noopener">
@@ -916,7 +932,10 @@
           </div>
           <div class="spec-line">
             <span>5% Broken Std · Sortex · 5–50 kg packs</span>
-            <a class="pdf-inline" href="./spec-sheet.pdf" target="_blank" rel="noopener">Rate &amp; Spec PDF ↗</a>
+            <div class="spec-links">
+              <a class="pdf-inline" href="./gallery/">Grain Gallery ↗</a>
+              <a class="pdf-inline" href="./spec-sheet.pdf" target="_blank" rel="noopener">Rate PDF ↗</a>
+            </div>
           </div>
         </article>
 
@@ -1013,6 +1032,7 @@
           <div class="direct-meta">
             <div>Email: <a href="mailto:syed@syedtrade.in">syed@syedtrade.in</a></div>
             <div>Phone / WhatsApp: <a href="tel:+918768618010">+91 87686 18010</a></div>
+            <div>Rice Photos: <a href="./gallery/">View Origin Grain Gallery ↗</a></div>
             <div>Spec Sheet: <a href="./spec-sheet.pdf" target="_blank" rel="noopener">Download Rice Rates &amp; Specs (PDF)</a></div>
             <div>Base: Memari, Purba Bardhaman · West Bengal, India</div>
           </div>
@@ -1096,6 +1116,7 @@
       <div>© <span id="yr">2026</span> Syed Sarfaraj Amed · <span style="color: var(--ivory);">syedtrade.in</span></div>
       <div class="footer-tag">Farm-to-Port · Purba Bardhaman · West Bengal</div>
       <div class="footer-links">
+        <a href="./gallery/">Gallery</a>
         <a href="./spec-sheet.pdf" target="_blank" rel="noopener">Spec Sheet</a>
         <a href="https://www.linkedin.com/in/akashsyed/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://x.com/AkashSYED" target="_blank" rel="noopener">X / Twitter</a>
